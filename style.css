@@ -1,0 +1,24 @@
+.main-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: right;
+    align-items: center;
+    
+}
+
+.main-div{
+    background-color: white;
+        width: 70%;
+        max-width: 700px;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        line-height: 1.7;
+}
+
+#para{
+    width: 500px;
+}
+h1{
+    margin-left: 230px;
+}
